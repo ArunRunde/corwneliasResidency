@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Hotel — Animated Landing</title>
+	<link rel="preload" href="assets/video/hote.mp4" as="video" type="video/mp4">
+	<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+	<div class="scroll-progress" id="scrollProgress"></div>
+	<header class="site-header">
+    <div class="container">
+        <div class="nav-brand" style="display:flex;align-items:center;gap:12px;">
+            <img src="assests/logo6.png" alt="Crownelia Residency Logo" style="height:80px;width:auto;">
+            <span style="font-size:1.6rem;font-weight:700;font-style:italic;">Crownelia Residency</span>
+        </div>
+        <button class="nav-toggle" aria-label="Open navigation" id="navToggle">&#9776;</button>
+        <nav class="nav" id="mainNav">
+            <a href="#about">About</a>
+            <a href="#rooms">Rooms</a>
+            <a href="#amenities">Amenities</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </div>
+</header>
+
+	<section class="hero" aria-label="Hero video">
+		<div class="residency-brand" style="position:absolute;top:120px;left:50%;transform:translateX(-50%);z-index:2;display:flex;align-items:center;gap:32px;">
+			<img src="assests/logo6.png" alt="Crownelia Residency Logo" style="height:200px;width:auto;">
+			<span style="font-size:4rem;font-style:italic;font-weight:700;">Crownelia Residency</span>
+		</div>
+		<img src="assests/home.jpg" alt="Hero" class="hero__video hero-zoom-effect">
+		<div class="hero__overlay"></div>
+		<div class="hero__content container">
+			<h1 class="headline reveal">Welcome to Our Hotel</h1>
+			<p class="subhead reveal" style="--delay:120ms;">Experience comfort, style, and unforgettable stays.</p>
+			<div class="cta-row reveal" style="--delay:240ms;">
+				<a class="btn btn--primary" href="#rooms">Book Now</a>
+				<a class="btn btn--ghost" href="#about">Explore</a>
+			</div>
+		</div>
+	</section>
+
+	<main>
+		
+
+		<section id="rooms" class="section alt tight">
+			<div class="container">
+				<h2 class="reveal">Rooms & Suites</h2>
+				<p class="section-intro reveal" style="--delay:100ms;">Choose from thoughtfully designed rooms and suites, each crafted for restful nights and inspiring mornings.</p>
+				<div class="cards">
+					<article class="card reveal-left card-attractive">
+						<img src="assests/dulux.jpg" alt="Room" class="card__media">
+						<h3 class="card__title">Deluxe King</h3>
+						<p class="card__copy">Spacious comfort with city views.</p>
+					</article>
+					<article class="card reveal-right card-attractive" style="--delay:120ms;">
+						<img src="assests/executive.jpg" alt="Room" class="card__media">
+						<h3 class="card__title">Executive Suite</h3>
+						<p class="card__copy">Elevated amenities for longer stays.</p>
+					</article>
+					<article class="card reveal-left card-attractive" style="--delay:240ms;">
+						<img src="assests/family.jpg" alt="Room" class="card__media">
+						<h3 class="card__title">Family Room</h3>
+						<p class="card__copy">Comfortable and connected for everyone.</p>
+					</article>
+				</div>
+			</div>
+		</section>
+        <section class="section tight">
+            <div class="container">
+                <h2 class="reveal">Gallery</h2>
+                <p class="section-intro reveal" style="--delay:100ms;">Explore moments from around the property—from welcoming lobbies to serene pools and vibrant dining spaces.</p>
+                <div class="media-row" id="galleryRow">
+                    <figure class="media-card reveal-zoom" data-images="assests/lobby1.jpg,assests/lobby2.jpg,assests/lobby3.jpg">
+                        <img class="media" src="assests/lobby1 (2).jpg" alt="Lobby slideshow">
+                        <figcaption>Lobby Highlights</figcaption>
+                    </figure>
+                    <figure class="media-card reveal-zoom" style="--delay:120ms;" data-images="assests/Conference2.jpg,assests/Conference3.jpg,assests/Conference4.jpg">
+                        <img class="media" src="assests/Conference1.jpg" alt="Suite slideshow">
+                        <figcaption>Conference Hall</figcaption>
+                    </figure>
+                    <figure class="media-card reveal-zoom" style="--delay:240ms;" data-images="assests/pool2.jpg,assests/pool3.jpg,assests/pool4.jpg">
+                        <img class="media" src="assests/pool1.jpg" alt="Pool slideshow">
+                        <figcaption>Pool Area</figcaption>
+                    </figure>
+                    <figure class="media-card reveal-zoom" style="--delay:360ms;" data-images="assests/dinning2.jpg,assests/dinning3.jpg,assests/dinning4.jpg">
+                        <img class="media" src="assests/dinning1.jpg" alt="Dining slideshow">
+                        <figcaption>Dining</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+        <section id="testimonials" class="section tight">
+            <div class="container">
+                <h2 class="reveal">What Our Guests Say</h2>
+                <div class="media-row">
+                    <div class="testimonial-card reveal-zoom">
+                        <blockquote>"The service was impeccable from the moment we arrived. The rooms are spacious, clean, and offer stunning city views. A truly 5-star experience!"</blockquote>
+                        <div class="testimonial-author">
+                            <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Avatar">
+                            <p>Sarah L.</p>
+                        </div>
+                    </div>
+                    <div class="testimonial-card reveal-zoom" style="--delay:120ms;">
+                        <blockquote>"A perfect getaway. The rooftop pool is a must-see, and the restaurant served some of the best food I've had. I'll definitely be back."</blockquote>
+                        <div class="testimonial-author">
+                            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Avatar">
+                            <p>Michael B.</p>
+                        </div>
+                    </div>
+                    <div class="testimonial-card reveal-zoom" style="--delay:240ms;">
+                        <blockquote>"We stayed in the family room and it was perfect for us. The staff were incredibly accommodating to our children. Highly recommended for families."</blockquote>
+                        <div class="testimonial-author">
+                            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Avatar">
+                            <p>Jessica P.</p>
+                        </div>
+                    </div>
+                     <div class="testimonial-card reveal-zoom" style="--delay:360ms;">
+                        <blockquote>"I travel for business constantly, and this hotel stands out. The executive suite was quiet, comfortable, and had everything I needed to work and relax."</blockquote>
+                        <div class="testimonial-author">
+                            <img src="https://randomuser.me/api/portraits/men/46.jpg" alt="Avatar">
+                            <p>David H.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="stats" class="section tight">
+            <div class="container">
+                <h2 class="reveal-left">Why Guests Love Us</h2>
+                <p class="section-intro reveal" style="--delay:120ms;">Our guests return for the details: welcoming spaces, attentive staff, and thoughtful amenities that elevate every visit.</p>
+                <div class="stats-grid">
+                    <div class="stat reveal-zoom">
+                        <div class="stat__num" data-countup data-target="1200" data-duration="1500">0</div>
+                        <p class="stat__label">Happy Guests</p>
+                    </div>
+                    <div class="stat reveal-zoom" style="--delay:120ms;">
+                        <div class="stat__num" data-countup data-target="350" data-duration="1500">0</div>
+                        <p class="stat__label">5★ Reviews</p>
+                    </div>
+                    <div class="stat reveal-zoom" style="--delay:240ms;">
+                        <div class="stat__num" data-countup data-target="48" data-duration="1500">0</div>
+                        <p class="stat__label">Rooms</p>
+                    </div>
+                    <div class="stat reveal-zoom" style="--delay:360ms;">
+                        <div class="stat__num" data-countup data-target="12" data-duration="1500">0</div>
+                        <p class="stat__label">Awards</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+		<section id="amenities" class="section tight">
+			<div class="container grid-3">
+				
+			</div>
+		</section>
+	</main>
+
+	<footer id="contact" class="site-footer">
+    <div class="container">
+        <div class="footer-contact">
+            <p><span style="font-size:1.2em;vertical-align:middle;">&#x1F4CD;</span> Nagercoil Junction, Near Blue Residency</p>
+            <p><span style="font-size:1.2em;vertical-align:middle;">&#x260E;</span> +91 98765 43210</p>
+            <p><span style="font-size:1.2em;vertical-align:middle;">&#x2709;</span> crownelia@residency.com</p>
+        </div>
+        <p>© <span id="year"></span> Crownelia Residency. All rights reserved.</p>
+    </div>
+</footer>
+
+	<!-- Modal for room details and booking -->
+<div id="roomModal" class="modal" style="display:none;">
+  <div class="modal-content">
+    <span class="close" id="closeModal">&times;</span>
+    <img id="modalImg" src="" alt="Room" style="width:100%;border-radius:12px;">
+    <h2 id="modalTitle"></h2>
+    <p id="modalDesc"></p>
+    <button id="bookNowBtn" class="btn btn--primary" style="margin:18px 0 0;">Book This Room</button>
+    <form id="bookingForm" action="https://formsubmit.co/krishuui987@gmail.com" method="POST" style="display:none;margin-top:18px;text-align:left;">
+      <label>Check-in Date:<br><input type="date" name="checkin" required></label><br>
+      <label>Check-out Date:<br><input type="date" name="checkout" required></label><br>
+      <label>Guests:<br><input type="number" name="guests" min="1" max="10" required></label><br>
+      <label>Name:<br><input type="text" name="name" required></label><br>
+      <label>Email:<br><input type="email" name="email" required></label><br>
+      <label>Phone:<br><input type="tel" name="phone" required></label><br>
+      <button type="submit" class="btn btn--primary" style="margin-top:12px;">Submit Booking</button>
+    </form>
+    <div id="bookingSuccess" style="display:none;margin-top:18px;color:green;font-weight:bold;">Booking successful! Confirmation sent to your email.</div>
+  </div>
+</div>
+
+	<script src="js/main.js" defer></script>
+	<script>
+	// Highlight active nav link on scroll
+	window.addEventListener('scroll', function() {
+	  const sections = ['about', 'rooms', 'amenities', 'contact'];
+	  let current = '';
+	  sections.forEach(id => {
+	    const section = document.getElementById(id);
+	    if (section) {
+	      const sectionTop = section.offsetTop - 70;
+	      if (window.scrollY >= sectionTop) {
+	        current = id;
+	      }
+	    }
+	  });
+	  document.querySelectorAll('.nav a').forEach(link => {
+	    link.classList.remove('active');
+	    if (link.getAttribute('href') === '#' + current) {
+	      link.classList.add('active');
+	    }
+	  });
+	});
+
+	// Room card modal functionality
+const roomCards = document.querySelectorAll('.card-attractive');
+const modal = document.getElementById('roomModal');
+const closeModal = document.getElementById('closeModal');
+const modalImg = document.getElementById('modalImg');
+const modalTitle = document.getElementById('modalTitle');
+const modalDesc = document.getElementById('modalDesc');
+const bookNowBtn = document.getElementById('bookNowBtn');
+const bookingForm = document.getElementById('bookingForm');
+roomCards.forEach(card => {
+  card.addEventListener('click', function() {
+    modal.style.display = 'block';
+    modalImg.src = card.querySelector('img').src;
+    modalTitle.textContent = card.querySelector('.card__title').textContent;
+    modalDesc.textContent = card.querySelector('.card__copy').textContent;
+    bookNowBtn.style.display = 'block';
+    bookingForm.style.display = 'none';
+    document.getElementById('bookingSuccess').style.display = 'none';
+  });
+});
+bookNowBtn.onclick = function() {
+  bookNowBtn.style.display = 'none';
+  bookingForm.style.display = 'block';
+};
+closeModal.onclick = function() {
+  modal.style.display = 'none';
+};
+window.onclick = function(event) {
+  if (event.target == modal) {
+    modal.style.display = 'none';
+  }
+};
+bookingForm.onsubmit = function(e) {
+  // Let Formspree handle submission and confirmation
+  setTimeout(function() {
+    bookingForm.style.display = 'none';
+    document.getElementById('bookingSuccess').style.display = 'block';
+  }, 1000);
+};
+
+// Hamburger menu toggle for mobile
+const navToggle = document.getElementById('navToggle');
+const mainNav = document.getElementById('mainNav');
+navToggle.addEventListener('click', function() {
+  mainNav.classList.toggle('is-open');
+});
+// Close nav when clicking outside or on a link (mobile)
+document.addEventListener('click', function(e) {
+  if (mainNav.classList.contains('is-open')) {
+    if (!mainNav.contains(e.target) && e.target !== navToggle) {
+      mainNav.classList.remove('is-open');
+    }
+    if (e.target.tagName === 'A' && mainNav.contains(e.target)) {
+      mainNav.classList.remove('is-open');
+    }
+  }
+});
+	</script>
+</body>
+</html>
